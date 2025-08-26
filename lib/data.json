@@ -1,0 +1,249 @@
+[
+  {
+    "name": "Botulizm",
+    "items": [
+      "Yashirin davri-1-2 soatgacha",
+      "Yashirin davri 1 kun",
+      "Yashirin davri 15 kungacha",
+      "Diplopiya",
+      "Ptoz",
+      "Anizokoriya",
+      "Nistagm",
+      "Nigohning falaji",
+      "Konvergensiyani buzilishi",
+      "Og‘izning qurishi",
+      "Chanqash",
+      "Disfagiya",
+      "Dizartriya",
+      "Yumshoq tanglay falaji",
+      "Xansirash",
+      "Nafas olish ritmining buzilishi",
+      "Sianoz",
+      "Nafas to‘xtashi",
+      "Peshob ajralishini buzilishi",
+      "Ichak parezi",
+      "Bradikardiyani taxikardiyaga o‘tishi",
+      "Teri shilliq qavatini rangparligi",
+      "Intoksikasiyani kuchsizligi",
+      "Anamnezidan uyda tayyorlangan sabzavot, baqlajon ikrasini iste'mol qilganligi",
+      "Anamnezidan uyda tayyorlangan marinadlangan mahsulotlarni iste'mol qilganligi (bodring, qo'zoqorin, va b.q.)",
+      "Anamnezidan uyda tayyorlangan qadoqlangan go'sht, dudlangan baliq iste'mol qilganligi",
+      "Anamnezidan bozordan sotib olingan konservatsiya mahsulotlarini, qadoqlangan go'sht, dudlangan baliqni iste'mol qilganligi"
+    ]
+  },
+  {
+    "name": "Ovqat toksikoinfeksiyasi",
+    "items": [
+      "Guruhli kasallanish",
+      "Haroratni 39 Sgacha ko‘tarilishi",
+      "10-15 marta diareya",
+      "10-15 martadan ko‘p diareya",
+      "Gastrit belgilari",
+      "Gipovolemiya",
+      "Leykositoz",
+      "EChTni oshganligi",
+      "Neytrofillez"
+    ]
+  },
+  {
+    "name": "Zaxarli qo‘zqorindan zaxarlanish",
+    "items": [
+      "Kofe quyiqasi ko‘rinishida qayd qilish",
+      "Tez tez qayd qilish",
+      "Talvasa sindromi",
+      "Xushini yo‘qotish",
+      "Poliorgan yetishmovchilik",
+      "Gipersalivasiya",
+      "Gallyusinasiya"
+    ]
+  },
+  {
+    "name": "Qizil muxomor yoki govorushka qo‘zqorindan zaxarlanish",
+    "items": [
+      "Kasallik 1 soat ichida rivojlanadi",
+      "Gipergidroz",
+      "So‘lakni oqishi",
+      "Ko‘z yoshini oqishi",
+      "Ko‘z qorachig‘ini kichrayishi",
+      "Bronxospazm belgilari",
+      "Xushini buzilishi",
+      "Gallyusinasiya"
+    ]
+  },
+  {
+    "name": "Atropin yoki belladonadan zaxarlanish",
+    "items": [
+      "Toksik psixoz",
+      "Agressiya",
+      "Xarakat qo‘zg‘aluvchanligi",
+      "Emosianal' qo‘zg‘aluvchanlik",
+      "Xushini yo‘qotish",
+      "Deliriy",
+      "Talvasa"
+    ]
+  },
+  {
+    "name": "Venrike sindromi",
+    "items": [
+      "Vitamin V1 yetishmovchiligida rivojlanadi",
+      "Alkogolizmda rivojlanadi",
+      "Surunkali och qolishdan rivojlanadi",
+      "Ataksiya",
+      "VI juft asab tolasini ikki tomonlama falaji yuzaga keladi",
+      "Abstinensiya",
+      "Korsakov amnestik sindrom",
+      "Psixikani buzilishi"
+    ]
+  },
+  {
+    "name": "Miasteniya",
+    "items": [
+      "Autoimmun kasallik",
+      "Nevrologik belgilarni bir qancha xaftada mobaynida rivojlanishi",
+      "Nevrologik belgilarni oylar mobaynida rivojlanishi",
+      "Nevrologik belgilarni xattoki yillar mobaynida rivojlanishi",
+      "Patologik charchash",
+      "Midriazni yo‘qligi",
+      "Ba'zi guruh mushaklarning shikastlanish belgilari. Bu belgilar bemor dam olgandan so‘ng yo‘qoladi"
+    ]
+  },
+  {
+    "name": "Davriy falaj",
+    "items": [
+      "Oyoq qo‘llar mushaklarni falaji",
+      "Mialgiya",
+      "Artralgiya",
+      "Ko‘zni xarakatlantiruvchi mushaklar shikastlanmasdan Reyno fenomeni borligi"
+    ]
+  },
+  {
+    "name": "Dermatomiozit",
+    "items": [
+      "Ko‘ndalang-targ‘il mushaklarini shikastlanishi",
+      "Oyoq qo‘llarni proksimal' qismlarida xolsizlik",
+      "Bo‘yin mushaklarida oylar davomida kuchayib boruvchi xolsizlik",
+      "Bo‘yin mushaklarida yillar davomida kuchayib boruvchi xolsizlik",
+      "Bemorlar mustaqil harakat qila olmaydilar",
+      "Qo‘llarida buyumlarni ushlay ololmasliklari",
+      "Pnevmoniya",
+      "Yirik bo‘g‘imlarda eritematoz-dog‘li toshma",
+      "Tanada eritematoz-dog‘li toshma",
+      "Yuzlarida eritematoz-dog‘li toshma",
+      "Kaft qizarishi",
+      "Sinuvchi tirnoqlar",
+      "Terisi quruq",
+      "Giperkeratoz",
+      "Teri atrofiyasi"
+    ]
+  },
+  {
+    "name": "Giyena-Barr sindromi",
+    "items": [
+      "Ataksiya",
+      "Arefleksiya",
+      "Tana haroratini ko‘tarilishi",
+      "Yuz diplegiyasi",
+      "Sezgini buzilishlari",
+      "Likvor-xujayralarni me'yoriy ko‘rsatgichlarida oqsillarni oshganligi",
+      "Anamnezidan virusli infeksiya bilan kasallanganligi"
+    ]
+  },
+  {
+    "name": "Ensefalit",
+    "items": [
+      "Tana haroratini ko‘tarilishi",
+      "Uyquvchanlik",
+      "Uyqusizlik",
+      "Oyoq qo‘llarida falaj",
+      "Paresteziya borligi",
+      "Parezlar borligi",
+      "Likvorda aralash sitoz",
+      "Likvorda limfositar sitoz"
+    ]
+  },
+  {
+    "name": "Polimielit",
+    "items": [
+      "Harorat",
+      "Ko‘zni xarakatlantiruvchi mushaklarni bir tomonlama falaji",
+      "Tana falaji",
+      "Oyoq qo‘llarini falaji",
+      "Mushaklar atrofiyasi",
+      "Likvorda kasallikni boshlang‘ich davrida yuqori bo‘lmagan sitoz",
+      "Likvor keyinroq limfositar xarakterda bo‘ladi",
+      "Xushini buzilishlari",
+      "Kollaps kuzatiladi",
+      "Anamnezidan emlanmagan bemorlar bilan muloqtda bo‘lishi"
+    ]
+  },
+  {
+    "name": "O‘tkir bosh miya qon tomirlarining buzilishi",
+    "items": [
+      "Anamnezida qon tomir kasalliklarini borligi",
+      "Falaj bir tomomnolama bo‘ladi",
+      "Parezlar bir tomonlama bo‘ladi",
+      "Sezgirlikni buzilishi",
+      "Piramida belgilari",
+      "Xushini yo‘qotish",
+      "Xotirani yo‘qotish",
+      "Qonni ivuchanlik xususiyatini oshganligi"
+    ]
+  },
+  {
+    "name": "Tarqalgan poliradikulonevrit",
+    "items": [
+      "Oyoqlarni falaji",
+      "Ataksiya",
+      "Kasallikni 2-chi xaftasida parezni rivojlanishi",
+      "Kasallikni 2-chi xaftasida falajlarni rivojlanishi",
+      "2-chi xaftasidan ko‘proq muddatlarda parez va falajlarni rivojlanishi"
+    ]
+  },
+  {
+    "name": "Insult",
+    "items": [
+      "Doimiy ravishda yumshoq tanglay parezi",
+      "Til parezi",
+      "Ovoz boylamlarini parezi",
+      "Falaj",
+      "Sezgirlikni bir tomonlama buzilishlari",
+      "Xushini yo‘qotishi",
+      "Piramidal' belgilari",
+      "Miyacha belgilari"
+    ]
+  },
+  {
+    "name": "Enterovirusli infeksiya",
+    "items": [
+      "Diareya 4-5 kun davomida bo‘ladi",
+      "Tomoqda kuchli kataral' belgilar",
+      "Xalqumda kuchli kataral' belgilar",
+      "Yuqori tana xarorati",
+      "Artralgiya",
+      "Mialgiya",
+      "Pufakchali toshmalar og‘iz bo‘shlig‘ida",
+      "Pufakchali toshmalar barmoqlar orasida"
+    ]
+  },
+  {
+    "name": "Ustunli ensefalit",
+    "items": [
+      "Virusli infeksiya",
+      "Autoimmun holat",
+      "Artralgiya",
+      "Haroratni 38 S dan ko‘tarilishi",
+      "Uyquchanlik",
+      "Dezorientasiya"
+    ]
+  },
+  {
+    "name": "Psevdobul'bar sindrom",
+    "items": [
+      "Xar qanday holatda majburiy yig‘lash",
+      "Kam xollarda kulish kuzatiladi",
+      "Lab mushaklarni atrofiyasi",
+      "Pastki jag‘ refleksini oshib ketishi",
+      "Oral' avtomatizm reflekslarini rivojlanishi"
+    ]
+  }
+]
